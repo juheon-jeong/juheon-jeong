@@ -3,16 +3,34 @@
 **컴퓨터 비전 연구원** · 다중 객체 추적 · 제조 현장 비전 AI
 다중 객체 추적을 연구했고, 제조 현장에 비전 AI를 구축합니다.
 
-[Portfolio PDF](./portfolio_juheon_jeong.pdf) · [Blog](https://velog.io/@juheon-jeong) · jjh990427@naver.com
+[Portfolio PDF](./portfolio_juheon_jeong.pdf) · [LinkedIn](https://www.linkedin.com/in/%EC%A3%BC%ED%97%8C-%EC%A0%95-9a8690260/) · [Blog](https://velog.io/@juheon-jeong) · jjh990427@naver.com
+
+## News
+
+- **2026.01** 디엘정보기술 인공지능 분석모델팀 입사
+- **2025** NeurIPS 2025 논문 게재 (공동 1저자)
+- **2024.11** 2024 바이오AI 경진대회 대상
 
 ## Publications
 
-| 학회 | 논문 | 역할 | 결과 · 코드 |
-|---|---|---|---|
-| NeurIPS 2025 | Dual-Path Temporal Decoder for End-to-End Multi-Object Tracking | 공동 1저자 | DanceTrack HOTA 74.1 (+1.5) · [code](https://github.com/altkddhfcjs/DualTemporalMOT) |
-| IEIE 2025 | 강건한 다중 객체 추적을 위한 변형 쿼리 어텐션 | 1저자 | DanceTrack HOTA 72.6 → 73.3 |
-| ICCAS 2023 | Prediction based Auto-Pilot Interface for Drone to Object Chasing | 공동 1저자 | |
-| KCC 2023 | 엣지 컴퓨팅 기반 주행 차선 침범 차량 감지 시스템 | 2저자 | |
+### Dual-Path Temporal Decoder for End-to-End Multi-Object Tracking
+**NeurIPS 2025** · 공동 1저자 · [Paper](https://openreview.net/forum?id=T64Fa2hCZn) · [Code](https://github.com/altkddhfcjs/DualTemporalMOT) · [Blog](https://velog.io/@juheon-jeong/dptd-neurips-2025)
+
+<img src="./assets/dptd.gif" width="520" alt="한 대상의 기억 칸이 두 갈래로 갈라져 한쪽은 현재 프레임으로 갱신되고 다른 쪽은 고정된 채 다시 합쳐지는 그림">
+
+- DanceTrack 시험셋 HOTA 74.1 (비교 모델 중 최고 대비 +1.5), SportsMOT 시험셋 HOTA 73.9 (+1.3)
+- 신뢰도 기반 갱신 억제 설계 (검증셋 HOTA 67.9 → 69.1)
+
+### 강건한 다중 객체 추적을 위한 변형 쿼리 어텐션
+**IEIE 2025** · 1저자 · [Blog](https://velog.io/@juheon-jeong/dqa-ieie-2025)
+
+<img src="./assets/dqa.gif" width="520" alt="이전 프레임 대상의 기억 칸이 현재 이미지의 몇 군데 점을 골라 닮은 정도를 비교한 뒤 갱신되는 그림">
+
+- ColTrack 기반, DanceTrack 시험셋 HOTA 72.6 → 73.3, IDF1 74.0 → 76.3
+
+### 그 밖의 논문
+- **ICCAS 2023** · 공동 1저자 — Prediction based Auto-Pilot Interface for Drone to Object Chasing using Historical TSPI Data
+- **KCC 2023** · 2저자 — 엣지 컴퓨팅 기반 주행 차선 침범 차량 감지 시스템
 
 ## Experience
 
@@ -20,7 +38,10 @@
   - 반도체 검사 이미지 결함 분류: 분류 모델 4종 비교, 전처리 +5%p · 손실 함수 변경 +4%p
   - 작업자 안전 CCTV 분석: 탐지+규칙 / 제로샷 / VLM 비교 후 실시간 방식 결정
 - **충남대학교 컴퓨터비전 연구실** (2023.03 ~ 2025.12) — 다중 객체 추적 연구, 연구 과제 3건
-- **2024 바이오AI 경진대회 대상**
+
+## Education
+
+- **충남대학교 컴퓨터공학 석사** (2024.03 ~ 2026.02) · 학점 4.44 / 4.5
 
 ## Tech notes
 
