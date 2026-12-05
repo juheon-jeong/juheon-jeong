@@ -16,7 +16,7 @@
 ### Dual-Path Temporal Decoder for End-to-End Multi-Object Tracking
 **NeurIPS 2025** · 공동 1저자 · [Paper](https://openreview.net/forum?id=T64Fa2hCZn) · [Code](https://github.com/altkddhfcjs/DualTemporalMOT) · [Blog](https://velog.io/@juheon-jeong/dptd-neurips-2025)
 
-<img src="./assets/dptd.gif" width="520" alt="한 대상의 기억 칸이 두 갈래로 갈라져 한쪽은 현재 프레임으로 갱신되고 다른 쪽은 고정된 채 다시 합쳐지는 그림">
+<img src="./assets/dptd_overview.png" width="720" alt="Dual-Path Temporal Decoder 모델 구조">
 
 - DanceTrack 시험셋 HOTA 74.1 (비교 모델 중 최고 대비 +1.5), SportsMOT 시험셋 HOTA 73.9 (+1.3)
 - 신뢰도 기반 갱신 억제 설계 (검증셋 HOTA 67.9 → 69.1)
@@ -24,7 +24,7 @@
 ### 강건한 다중 객체 추적을 위한 변형 쿼리 어텐션
 **IEIE 2025** · 1저자 · [Blog](https://velog.io/@juheon-jeong/dqa-ieie-2025)
 
-<img src="./assets/dqa.gif" width="520" alt="이전 프레임 대상의 기억 칸이 현재 이미지의 몇 군데 점을 골라 닮은 정도를 비교한 뒤 갱신되는 그림">
+<img src="./assets/dqa_overview.png" width="720" alt="제안 모델과 DQA 모듈 구조">
 
 - ColTrack 기반, DanceTrack 시험셋 HOTA 72.6 → 73.3, IDF1 74.0 → 76.3
 
