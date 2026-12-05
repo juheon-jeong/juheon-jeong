@@ -30,7 +30,7 @@
 
 ### 그 밖의 논문
 - **ICCAS 2023** · 공동 1저자 — Prediction based Auto-Pilot Interface for Drone to Object Chasing using Historical TSPI Data
-- **KCC 2023** · 2저자 — 엣지 컴퓨팅 기반 주행 차선 침범 차량 감지 시스템
+- **KSC 2023** · 2저자 — 엣지 컴퓨팅 기반 주행 차선 침범 차량 감지 시스템
 
 ## Experience
 
